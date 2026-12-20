@@ -80,7 +80,7 @@ found — please confirm or correct each before launch.
 - [ ] The ceremony is unplugged
 - [ ] Open bar all night (still on the dinner menu card; the FAQ question
       "Will there be a bar?" was removed 2026-10-14)
-- [ ] Dress code is "fancy funky"
+- [ ] Dress code is "fancy but fun" (changed from "fancy funky" 2026-12-20 so guests don't come in costumes)
 
 **Bok history + addresses**
 - [ ] 1935 construction starts / 1938 opens / 1986 National Register / 2013 closes
